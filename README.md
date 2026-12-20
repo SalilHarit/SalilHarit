@@ -1,15 +1,20 @@
-![Salil Harit, software engineer. Backend systems, mobile apps, and financial tools.](assets/profile-banner.png)
+# Salil Harit
 
-I build backend services, offline-first mobile apps, and financial tools. My public projects include architecture notes and local test instructions alongside the code.
+**Java & Spring Boot backend engineering · Product engineering**
 
-## Selected projects
+I turn business workflows into software with clear data models, practical interfaces, and checks that show what works. I’m open to **full-time, entry-level roles in Java/Spring Boot backend engineering and product engineering**.
 
-| Project | What to explore |
+[Portfolio](https://salil.codeforgelabs.org/) · [Java Backend Résumé](https://salil.codeforgelabs.org/resume.pdf)
+
+## Explore the code
+
+| Project | What to look at |
 | --- | --- |
-| [**DocGrid**](https://github.com/SalilHarit/DocGrid-private-history) | A self-hosted PDF backend built with Java, Spring Boot, and PostgreSQL. Explore private uploads, owner-scoped downloads, and the [local verification workflow](https://github.com/SalilHarit/DocGrid-private-history/blob/main/docs/06-verification.md#m01-local-verification). |
-| [**PDF Workspace**](https://github.com/SalilHarit/pdf-workspace) | An offline-first Android PDF reader built with Kotlin and Jetpack Compose. Browse local files, keep several PDFs open, and resume each document at its saved page and zoom. |
+| [DocGrid backend](https://github.com/SalilHarit/DocGrid-private-history) | A self-hosted PDF backend in **Java, Spring Boot, and PostgreSQL**. See the upload and retrieval flow and the [local build and database checks](https://github.com/SalilHarit/DocGrid-private-history/blob/main/docs/06-verification.md#m01-local-verification). |
+| [PDF Workspace](https://github.com/SalilHarit/pdf-workspace) | An offline-first Android PDF reader in **Kotlin and Jetpack Compose**. It remembers each document’s page and zoom across tabs and app restarts. |
 
+## Product engineering case studies
 
-## Tools I work with
-
-`Java` `Spring Boot` `PostgreSQL` `Docker` · `Kotlin` `Jetpack Compose` `Flutter` · `TypeScript` `React`
+- [**FAMS**](https://salil.codeforgelabs.org/work/fams) — Redesigned fixed-asset acquisition so one supplier invoice can record multiple asset types. A reconstructed five-type invoice went from five submissions to one.
+- [**AstroVista**](https://salil.codeforgelabs.org/work/astrovista) — Led application delivery for a creator’s paid classes and replays. The purchase preserves the buyer’s access terms when an offer changes.
+- [**SEC ERP**](https://salil.codeforgelabs.org/work/sec-erp) — Narrowed a broader security operations product to an internal offline trip-reporting pilot. The app records route points on the device so supervisors can prepare reports without a connection.
