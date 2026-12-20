@@ -4,7 +4,7 @@
 
 [Portfolio](https://salil.codeforgelabs.org/) · [Java Backend Résumé](https://salil.codeforgelabs.org/resume.pdf)
 
-![Creating structure from ambiguity. In FAMS, one supplier invoice with several asset types becomes one acquisition. Assets keep individual identities and custody can be assigned later.](assets/backend-flow.svg)
+![Creating structure from ambiguity. In FAMS, one supplier invoice with several asset types becomes one acquisition. Assets keep individual identities and custody can be assigned later.](https://raw.githubusercontent.com/SalilHarit/SalilHarit/b1a10fe2083e0d813792bb6d84777cf281c57af6/assets/backend-flow.svg)
 
 I look for what can be recorded now, what still needs a decision, and what the software must preserve between those steps.
 
