@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="324" viewBox="0 0 880 324" role="img">
+<title>Salil Harit — Creating structure from ambiguity</title>
+<style>
+  text{font-family:Arial,sans-serif;fill:#182e32}
+  .accent{fill:#08786e}
+  .warm{fill:#b56b14}
+  .muted{fill:#465d64}
+  .line{stroke:#188779;fill:none}
+  .point{animation:order 11s cubic-bezier(.65,0,.25,1) infinite}
+  .grid{animation:connect 11s ease-in-out infinite}
+  @keyframes order{
+    0%,8%,100%{transform:translate(var(--x),var(--y))}
+    46%,78%{transform:translate(0,0)}
+  }
+  @keyframes connect{0%,31%,96%,100%{opacity:0}52%,78%{opacity:1}}
+  @media(prefers-color-scheme:dark){
+    text{fill:#f2f0eb}.accent{fill:#80deca}.warm{fill:#f4c27c}.muted{fill:#b4c6ce}.line{stroke:#80deca}
+  }
+  @media(prefers-reduced-motion:reduce){.point,.grid{animation:none}}
+</style>
+<g transform="translate(8 56) scale(1.15)">
+  <path d="M5 17 16 6h18l-6 6H18l-7 7v7l-6 6z" fill="#8c999f"/>
+  <path class="accent" d="M35 23 24 34H6l6-6h10l7-7v-7l6-6z"/>
+</g>
+<text x="69" y="88" font-size="26" font-weight="600">Salil Harit</text>
+<text x="10" y="164" font-size="50" font-weight="700" letter-spacing="-2">Creating structure</text>
+<text x="10" y="221" class="accent" font-size="50" font-weight="700" letter-spacing="-2">from ambiguity.</text>
+<text x="13" y="270" class="muted" font-size="22">Backend &amp; product engineering</text>
+<g class="grid">
+  <path class="line" stroke-width="1" opacity=".22" d="M678 26l136 68 M678 26l-136 68 M678 26v136 M678 60l136 68 M678 60l-136 68 M678 94l136 68 M678 94l-136 68 M678 128l136 68 M678 128l-136 68 M678 162l136 68 M678 162l-136 68 M644 43l136 68 M644 43v136 M644 77l136 68 M644 111l136 68 M644 145l136 68 M644 179l136 68 M610 60l136 68 M610 60v136 M610 94l136 68 M610 128l136 68 M610 162l136 68 M610 196l136 68 M576 77l136 68 M576 77v136 M576 111l136 68 M576 145l136 68 M576 179l136 68 M576 213l136 68 M542 94l136 68 M542 94v136 M542 128l136 68 M542 162l136 68 M542 196l136 68 M542 230l136 68 M712 43l-136 68 M712 43v136 M712 77l-136 68 M712 111l-136 68 M712 145l-136 68 M712 179l-136 68 M678 60v136 M644 77v136 M610 94v136 M576 111v136 M746 60l-136 68 M746 60v136 M746 94l-136 68 M746 128l-136 68 M746 162l-136 68 M746 196l-136 68 M712 77v136 M678 94v136 M644 111v136 M610 128v136 M780 77l-136 68 M780 77v136 M780 111l-136 68 M780 145l-136 68 M780 179l-136 68 M780 213l-136 68 M746 94v136 M712 111v136 M678 128v136 M644 145v136 M814 94l-136 68 M814 94v136 M814 128l-136 68 M814 162l-136 68 M814 196l-136 68 M814 230l-136 68 M780 111v136 M746 128v136 M712 145v136 M678 162v136"/>
+  <path class="line" stroke-width="2" d="M678 26l136 68v136l-136 68-136-68V94z M542 94l136 68 136-68M678 162v136"/>
+</g>
+<circle class="point warm" cx="678" cy="26" r="4.3" style="--x:103px;--y:136px"/>
+<circle class="point accent" cx="644" cy="43" r="4.3" style="--x:-88px;--y:228px"/>
+<circle class="point accent" cx="610" cy="60" r="4.3" style="--x:218px;--y:160px"/>
+<circle class="point accent" cx="576" cy="77" r="4.3" style="--x:226px;--y:188px"/>
+<circle class="point accent" cx="542" cy="94" r="4.3" style="--x:298px;--y:104px"/>
+<circle class="point accent" cx="542" cy="128" r="4.3" style="--x:178px;--y:-72px"/>
+<circle class="point accent" cx="542" cy="162" r="4.3" style="--x:-12px;--y:-57px"/>
+<circle class="point accent" cx="542" cy="196" r="4.3" style="--x:206px;--y:-143px"/>
+<circle class="point accent" cx="542" cy="230" r="4.3" style="--x:226px;--y:40px"/>
+<circle class="point accent" cx="712" cy="43" r="4.3" style="--x:-12px;--y:45px"/>
+<circle class="point accent" cx="678" cy="60" r="4.3" style="--x:-174px;--y:97px"/>
+<circle class="point accent" cx="644" cy="77" r="4.3" style="--x:68px;--y:173px"/>
+<circle class="point accent" cx="610" cy="94" r="4.3" style="--x:78px;--y:162px"/>
+<circle class="point warm" cx="576" cy="111" r="4.3" style="--x:194px;--y:62px"/>
+<circle class="point accent" cx="576" cy="145" r="4.3" style="--x:31px;--y:95px"/>
+<circle class="point accent" cx="576" cy="179" r="4.3" style="--x:106px;--y:23px"/>
+<circle class="point accent" cx="576" cy="213" r="4.3" style="--x:38px;--y:-88px"/>
+<circle class="point accent" cx="576" cy="247" r="4.3" style="--x:115px;--y:40px"/>
+<circle class="point accent" cx="746" cy="60" r="4.3" style="--x:47px;--y:77px"/>
+<circle class="point accent" cx="712" cy="77" r="4.3" style="--x:127px;--y:104px"/>
+<circle class="point accent" cx="678" cy="94" r="4.3" style="--x:48px;--y:48px"/>
+<circle class="point accent" cx="644" cy="111" r="4.3" style="--x:38px;--y:3px"/>
+<circle class="point accent" cx="610" cy="128" r="4.3" style="--x:240px;--y:47px"/>
+<circle class="point accent" cx="610" cy="162" r="4.3" style="--x:134px;--y:-77px"/>
+<circle class="point accent" cx="610" cy="196" r="4.3" style="--x:43px;--y:-141px"/>
+<circle class="point accent" cx="610" cy="230" r="4.3" style="--x:17px;--y:-79px"/>
+<circle class="point warm" cx="610" cy="264" r="4.3" style="--x:221px;--y:-172px"/>
+<circle class="point accent" cx="780" cy="77" r="4.3" style="--x:-68px;--y:132px"/>
+<circle class="point accent" cx="746" cy="94" r="4.3" style="--x:94px;--y:93px"/>
+<circle class="point accent" cx="712" cy="111" r="4.3" style="--x:75px;--y:118px"/>
+<circle class="point accent" cx="678" cy="128" r="4.3" style="--x:-147px;--y:-55px"/>
+<circle class="point accent" cx="644" cy="145" r="4.3" style="--x:4px;--y:141px"/>
+<circle class="point accent" cx="644" cy="179" r="4.3" style="--x:-133px;--y:-53px"/>
+<circle class="point accent" cx="644" cy="213" r="4.3" style="--x:203px;--y:-43px"/>
+<circle class="point accent" cx="644" cy="247" r="4.3" style="--x:17px;--y:-59px"/>
+<circle class="point accent" cx="644" cy="281" r="4.3" style="--x:-122px;--y:-181px"/>
+<circle class="point accent" cx="814" cy="94" r="4.3" style="--x:-97px;--y:174px"/>
+<circle class="point accent" cx="814" cy="128" r="4.3" style="--x:-147px;--y:-79px"/>
+<circle class="point accent" cx="814" cy="162" r="4.3" style="--x:-254px;--y:-39px"/>
+<circle class="point warm" cx="814" cy="196" r="4.3" style="--x:39px;--y:-30px"/>
+<circle class="point accent" cx="814" cy="230" r="4.3" style="--x:-123px;--y:48px"/>
+<circle class="point accent" cx="780" cy="111" r="4.3" style="--x:-111px;--y:22px"/>
+<circle class="point accent" cx="780" cy="145" r="4.3" style="--x:-199px;--y:-69px"/>
+<circle class="point accent" cx="780" cy="179" r="4.3" style="--x:-106px;--y:21px"/>
+<circle class="point accent" cx="780" cy="213" r="4.3" style="--x:52px;--y:-99px"/>
+<circle class="point accent" cx="780" cy="247" r="4.3" style="--x:-206px;--y:-41px"/>
+<circle class="point accent" cx="746" cy="128" r="4.3" style="--x:-84px;--y:173px"/>
+<circle class="point accent" cx="746" cy="162" r="4.3" style="--x:-149px;--y:28px"/>
+<circle class="point accent" cx="746" cy="196" r="4.3" style="--x:64px;--y:-95px"/>
+<circle class="point accent" cx="746" cy="230" r="4.3" style="--x:-132px;--y:-9px"/>
+<circle class="point accent" cx="746" cy="264" r="4.3" style="--x:-81px;--y:-105px"/>
+<circle class="point accent" cx="712" cy="145" r="4.3" style="--x:-80px;--y:106px"/>
+<circle class="point warm" cx="712" cy="179" r="4.3" style="--x:-34px;--y:-97px"/>
+<circle class="point accent" cx="712" cy="213" r="4.3" style="--x:-177px;--y:-25px"/>
+<circle class="point accent" cx="712" cy="247" r="4.3" style="--x:-41px;--y:-2px"/>
+<circle class="point accent" cx="712" cy="281" r="4.3" style="--x:54px;--y:-39px"/>
+<circle class="point accent" cx="678" cy="162" r="4.3" style="--x:-57px;--y:13px"/>
+<circle class="point accent" cx="678" cy="196" r="4.3" style="--x:122px;--y:46px"/>
+<circle class="point accent" cx="678" cy="230" r="4.3" style="--x:-73px;--y:-36px"/>
+<circle class="point accent" cx="678" cy="264" r="4.3" style="--x:66px;--y:-140px"/>
+<circle class="point accent" cx="678" cy="298" r="4.3" style="--x:150px;--y:-204px"/>
+</svg>
