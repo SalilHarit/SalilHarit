@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="60" viewBox="0 0 210 60" role="img">
+<title>Résumé</title>
+<style>
+  text{font-family:Arial,sans-serif;fill:#182e32}
+  .accent{fill:#08786e}
+  .warm{fill:#b56b14}
+  .muted{fill:#465d64}
+  .line{stroke:#188779;fill:none}
+  .point{animation:order 11s cubic-bezier(.65,0,.25,1) infinite}
+  .grid{animation:connect 11s ease-in-out infinite}
+  @keyframes order{
+    0%,8%,100%{transform:translate(var(--x),var(--y))}
+    46%,78%{transform:translate(0,0)}
+  }
+  @keyframes connect{0%,31%,96%,100%{opacity:0}52%,78%{opacity:1}}
+  @media(prefers-color-scheme:dark){
+    text{fill:#f2f0eb}.accent{fill:#80deca}.warm{fill:#f4c27c}.muted{fill:#b4c6ce}.line{stroke:#80deca}
+  }
+  @media(prefers-reduced-motion:reduce){.point,.grid{animation:none}}
+</style>
+<circle class="point accent" cx="13" cy="22" r="2.7" style="--x:13px;--y:13px"/>
+<circle class="point accent" cx="21" cy="22" r="2.7" style="--x:-11px;--y:18px"/>
+<circle class="point accent" cx="29" cy="22" r="2.7" style="--x:-18px;--y:10px"/>
+<circle class="point accent" cx="13" cy="30" r="2.7" style="--x:-2px;--y:-12px"/>
+<circle class="point accent" cx="21" cy="30" r="2.7" style="--x:-7px;--y:-1px"/>
+<circle class="point accent" cx="29" cy="30" r="2.7" style="--x:5px;--y:10px"/>
+<circle class="point accent" cx="13" cy="38" r="2.7" style="--x:10px;--y:-23px"/>
+<circle class="point accent" cx="21" cy="38" r="2.7" style="--x:-4px;--y:-4px"/>
+<circle class="point accent" cx="29" cy="38" r="2.7" style="--x:-6px;--y:-11px"/>
+<text x="45" y="38" font-weight="600" font-size="21">Résumé</text><path class="line" stroke-width="2" d="M183 35l11-11m-11 0h11v11"/></svg>
