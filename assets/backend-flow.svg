@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Salil Harit — Backend and product engineering</title>
+  <desc id="desc">An animated request travels through a Java API, Spring Boot business rules, and a PostgreSQL database.</desc>
+  <style>
+    .trace { stroke-dasharray: 162; stroke-dashoffset: 162; animation: draw 900ms ease-out forwards; }
+    .trace.second { animation-delay: 1.15s; }
+    .node { opacity: .35; animation: illuminate 580ms ease-out forwards; }
+    .service { animation-delay: .82s; }
+    .database { animation-delay: 1.95s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes illuminate { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .trace { animation: none; stroke-dashoffset: 0; }
+      .node { animation: none; opacity: 1; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#263632" stroke-opacity=".6"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="758" height="258" rx="17"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="#141b19" d="M0 0h760v260H0z"/>
+    <path fill="url(#grid)" d="M0 137h760v123H0z"/>
+  </g>
+  <rect x="1" y="1" width="758" height="258" rx="17" fill="none" stroke="#40534d" stroke-width="2"/>
+  <path d="M32 133H728" stroke="#40534d"/>
+
+  <g transform="translate(29 34) scale(1.65)">
+    <path fill="#f2f0eb" d="M5 17 16 6h18l-6 6H18l-7 7v7l-6 6z"/>
+    <path fill="#81cebc" d="M35 23 24 34H6l6-6h10l7-7v-7l6-6z"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="112" y="69" fill="#f2f0eb" font-size="42" font-weight="700">Salil Harit</text>
+    <text x="114" y="102" fill="#aaced0" font-size="23">Backend &amp; product engineering</text>
+    <g fill="none" stroke-width="3">
+      <path d="M211 194H291 M469 194H549" stroke="#4b6159"/>
+      <path class="trace" d="M211 194H291" stroke="#81cebc"/>
+      <path class="trace second" d="M469 194H549" stroke="#81cebc"/>
+    </g>
+    <g fill="#1d2a26" stroke="#54756a">
+      <rect x="32" y="160" width="180" height="68" rx="8"/>
+      <rect x="290" y="160" width="180" height="68" rx="8"/>
+      <rect x="548" y="160" width="180" height="68" rx="8"/>
+    </g>
+    <g fill="#81cebc">
+      <circle class="node" cx="46" cy="174" r="4"/>
+      <circle class="node service" cx="304" cy="174" r="4"/>
+      <circle class="node database" cx="562" cy="174" r="4"/>
+    </g>
+    <g text-anchor="middle">
+      <g fill="#f2f0eb" font-size="23" font-weight="650">
+        <text x="122" y="192">Java</text>
+        <text x="380" y="192">Spring Boot</text>
+        <text x="638" y="192">PostgreSQL</text>
+      </g>
+      <g fill="#aaced0" font-size="17">
+        <text x="122" y="214">API request</text>
+        <text x="380" y="214">Business rules</text>
+        <text x="638" y="214">Store the result</text>
+      </g>
+    </g>
+  </g>
+</svg>
