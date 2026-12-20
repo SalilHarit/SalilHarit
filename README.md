@@ -6,6 +6,8 @@ I turn business workflows into software with clear data models, practical interf
 
 [Portfolio](https://salil.codeforgelabs.org/) · [Java Backend Résumé](https://salil.codeforgelabs.org/resume.pdf)
 
+![Animated flow from a Java API request through Spring Boot business rules to a PostgreSQL record](assets/backend-flow.svg)
+
 ## Explore the code
 
 | Project | What to look at |
